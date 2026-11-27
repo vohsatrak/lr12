@@ -1,38 +1,21 @@
-# lr12
+# Лабораторная работа №12
 
-This template should help get you started developing with Vue 3 in Vite.
+## Описание проекта
+SPA-приложение с тремя страницами
+Использован Vue-router  и  менеджер состояния Pinia 
 
-## Recommended IDE Setup
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Структура приложения
+Приложение состоит из 3 страниц:
+1. **Главная (`/`)** — страница с информацией о проекте.
+2. **API данные (`/api`)** — при переходе на страницу автоматически загружается список пользователей с сервера `jsonplaceholder.typicode.com` и отображается на экране.
+3. **Форма обратной связи (`/form`)** — форма для ввода имени, фамилии и email. При отправке данные собираются в объект и отправляются POST-запросом в формате JSON на сервер. Ответ сервера выводится на экран.
 
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+## Как запустить проект локально
+1. Установить зависимости:
+   ```bash
+   npm install
+2. Запустить:
+   ```bash
+   npm run dev
+3. Перейти по ссылке: http://localhost:5173/.
